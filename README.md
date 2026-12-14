@@ -1,5 +1,9 @@
 # site-mirror
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/site-mirror-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Create complete offline mirrors of websites with working links, optimized images, and full-text search.
 
 ## Features
